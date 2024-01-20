@@ -1,1 +1,1 @@
-Testing OzWebhookSample wiki!
+Testing AZ Function OzWebhookSample wiki!
